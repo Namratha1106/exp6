@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dark / Light Mode Toggle</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Welcome</h1>
+      <button id="mode-toggle" class="toggle-btn" aria-label="Toggle dark/light mode">
+        <span class="icon">🌙</span>
+        <span class="label">Dark Mode</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="card">
+        <h2>About</h2>
+        <p>This page supports both light and dark themes. Click the toggle button in the header to switch between modes. Your preference is saved in local storage so it persists across visits.</p>
+      </section>
+
+      <section class="card">
+        <h2>Features</h2>
+        <ul>
+          <li>Smooth transition between light and dark themes</li>
+          <li>Preference saved to local storage</li>
+          <li>Respects system color-scheme preference on first visit</li>
+          <li>Accessible toggle button</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Exp6 Project</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
